@@ -20,7 +20,7 @@
 University Projects are intended to be just tech demo, not for a real world application and may become just public archive
 
 ---
-# My Dotfiles and Setup
+# My Dotfiles and Setup (KINDA NORMIE IK) : 
 - Dotfile Repository : https://github.com/GreenShyDude/dotfiles
 - Text Editor : Neovim (Way before DHH spam lmao) Vis (When it will be fixed in terms of plugin usage, it is kinda broken rn)
 - Terminal Emulator : Kitty, Ghostty
